@@ -31,7 +31,7 @@
         "symfony/dotenv": "^7.2",
         "symfony/flex": "^2",
         "symfony/framework-bundle": "^7.2",
-        "symfony/runtime": "^7.2",
+        "symfony/runtime": "^8.2",
         "symfony/string": "^7.2",
         "symfony/twig-bundle": "^7.2",
         "symfony/yaml": "^7.2",
