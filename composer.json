@@ -21,7 +21,7 @@
         "aws/aws-sdk-php-symfony": "^2.7",
         "doctrine/annotations": "^2.0",
         "doctrine/dbal": "^4.2",
-        "doctrine/doctrine-bundle": "^2.12",
+        "doctrine/doctrine-bundle": "^3.4",
         "doctrine/doctrine-migrations-bundle": "3.6.*",
         "doctrine/orm": "^3.1",
         "symfony/asset": "^7.2",
